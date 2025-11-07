@@ -46,5 +46,5 @@ Met dit soort kleine inzichten wil ik ideeën opdoen voor **UX-verbeteringen** i
 * [iNaturalist Help: Quality Grade](https://www.inaturalist.org/pages/help)
 * Nielsen, J. (1994/2020). *10 usability heuristics for user interface design.* NN/g.
 
-Gemaakt door **Thijs van de Schaft**
+Gemaakt door Thijs van de Schaft
 Communication & Multimedia Design – Hogeschool Utrecht
