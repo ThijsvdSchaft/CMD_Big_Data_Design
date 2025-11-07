@@ -1,4 +1,4 @@
-# iNaturalist UX – eerste code-experimenten 🧩
+# iNaturalist UX – eerste code-experimenten
 
 Dit project hoort bij mijn eerste experimenten met code rond de app iNaturalist.  
 Het doel is om te ontdekken hoe ik met een beetje data en simpele visualisaties iets kan leren over de UX (gebruikerservaring) van de app.
